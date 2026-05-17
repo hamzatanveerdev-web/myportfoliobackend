@@ -63,6 +63,10 @@ app.post('/api/send-email', async (req, res) => {
   }
 });
 
+app.get('/',(req,res)=>{
+  res.status(200).json({ success: true, message: 'Server is running!' });
+});
+
 
 // Start server
 app.listen(PORT, () => {
